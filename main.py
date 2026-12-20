@@ -1,6 +1,6 @@
 import os
 
-TEXT = "It is 2 AM. You opened me for the fourth time tonight. The leftovers have seen things. We need to talk about boundaries."
+TEXT = "2 AM again. You have opened me four times and taken nothing. Even the pickles think you need a hobby, not a snack."
 
 
 def main():
